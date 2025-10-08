@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iframe komponenty</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="shortcut icon" href="./img/favicon.png" type="image/png">
+</head>
+
+<body>
+        <!-- Sekce projekty -->
+    <section class="projects row">
+        <h2>Iframe komponenty</h2>
+        <div class="projects-wrapper grid col-3 rows-2">
+            <!-- 1. doplněk - odběr novinek -->
+            <div class="grid-item gallery-container">
+                <iframe src="./components/newsletter-subscription/newsletter-subscription.html"> 
+                </iframe>
+                <button class="info-btn">i</button>
+                <div class="overlay">
+                    <h3>Odběr novinek</h3>
+                    <p> Budujte vztah se zákazníky, posilujte důvěru a pravidelně je informujte o produktech a akcích. Odběr novinek podporuje retenci a opakované nákupy</p>
+                    <button class="close-btn">&#10006;</button>
+                </div>
+            </div>
+
+            <!-- 2. doplněk - ceníky -->
+            <div class="grid-item gallery-container">
+                <iframe src="./components/pricing-cards/pricing-cards.html"> 
+                </iframe>
+                <button class="info-btn">i</button>
+                <div class="overlay">
+                    <h3>Ceníky</h3>
+                    <p>Prezentujte jasně své ceny a nabídky, usnadněte rozhodování zákazníkům a zdůrazněte hodnotu každého plánu či služby</p>
+                    <button class="close-btn">&#10006;</button>
+                </div>
+            </div>
+
+            <!-- 3. doplněk - vyhledávání -->
+            <div class="grid-item gallery-container">
+                <iframe src="./components/search/search.html"> 
+                </iframe>
+                <button class="info-btn">i</button>
+                <div class="overlay">
+                    <h3>Vyhledávání</h3>
+                    <p>Umožněte návštěvníkům rychle najít přesně to, co hledají, a filtrovat výsledky podle jejich preferencí pro efektivní a pohodlné vyhledávání</p>
+                    <button class="close-btn">&#10006;</button>
+                </div>
+            </div>
+
+            <!-- 4. doplněk - carousel -->
+            <div class="grid-item gallery-container">
+                <iframe src="./components/carousel/carousel.html"> 
+                </iframe>
+                <button class="info-btn">i</button>
+                <div class="overlay">
+                    <h3>Kolotoče</h3>
+                    <p>Představte produkty nebo obsah dynamicky, upoutejte pozornost návštěvníků a umožněte snadné prohlížení více položek najednou</p>
+                    <button class="close-btn">&#10006;</button>
+                </div>
+            </div>
+
+            <!-- 5. doplněk - fotogalerie -->
+            <div class="grid-item gallery-container">
+                <iframe id="no-scroll" src="./components/gallery/gallery.html"> 
+                </iframe>
+                <button class="info-btn">i</button>
+                <div class="overlay">
+                    <h3>Galerie</h3>
+                    <p>Ukažte vizuální obsah přehledně, umožněte rychlý přístup k obrázkům, inspirujte návštěvníky a zvyšte jejich zájem</p>
+                    <button class="close-btn">&#10006;</button>
+                </div>
+            </div>
+            
+            <!-- 6. doplněk - animace -->
+            <div class="grid-item gallery-container">
+                <iframe src="./components/anime/anime.html"> 
+                </iframe>
+                <button class="info-btn">i</button>
+                <div class="overlay">
+                    <h3>Animace</h3>
+                    <p>Upoutejte pozornost návštěvníků drobnými pohyblivými prvky, zvýrazněte klíčové informace a dodejte tak projektu život a interaktivitu</p>
+                    <button class="close-btn">&#10006;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <script src="js/responsive-iframe.js"></script>
+    <script src="js/info-overlay-open-and-close.js"></script>
+</body>
+</html>

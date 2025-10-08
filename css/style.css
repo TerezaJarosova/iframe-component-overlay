@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e1dedc;
+    font-family: sans-serif;
+    font-weight: 300;
+    color: #2b0e02;
+}
+
+/* Znovupoužitelné */
+.row {
+    width: 80%;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    padding-top: 60px;
+    font-size: 30px;
+}
+
+h2:after {
+    content: "";
+    display: block;
+    width: 150px;
+    height: 2px;
+    margin: 15px auto;
+    background: linear-gradient(90deg, #ff7f50, #bb3d06);
+}
+
+h3 {
+    font-size: 25px;
+    color: #bb3d06;
+    margin-bottom: 10px;
+}
+
+/* Grid */
+.projects .grid {
+    display: grid;
+    gap: 1rem;
+    justify-items: center;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    margin-top: 50px;
+}
+
+/* Utility třídy pro grid */
+.col-1 { grid-template-columns: repeat(1, 1fr); }
+.col-2 { grid-template-columns: repeat(2, 1fr); }
+.col-3 { grid-template-columns: repeat(3, 1fr); }
+
+.rows-1 { grid-template-rows: repeat(1, 1fr); }
+.rows-2 { grid-template-rows: repeat(2, 1fr); }
+
+.gap-2 { gap: 0.5rem; }
+.gap-4 { gap: 1rem; }
+.gap-6 { gap: 1.5rem; }
+
+/* Breakpointy pro grid */
+@media (min-width: 640px) {
+    .sm-grid-2 { grid-template-columns: repeat(2, 1fr); }
+    .sm-grid-3 { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (min-width: 1024px) {
+    .lg-grid-3 { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Projekty */
+.grid-item.gallery-container {
+    position: relative;
+    width: 100%;
+    padding-top: 60%;
+}
+
+.grid-item.gallery-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+}
+
+/* Info tlačítko */
+.info-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background-color: #f4e8e3;
+    font-size: 18px;
+    color: #2b0e02;
+    cursor: pointer;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    top: -2px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.83);
+    color: #f4e8e3;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.overlay.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* Close tlačítko overlay */
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border: none;
+    border-radius: 50%;
+    background-color: #f4e8e3;
+    font-size: 18px;
+    color: #2b0e02;
+    cursor: pointer;
+}
+
+/* Media queries responzivita */
+@media (max-width: 1190px) {
+    .projects .grid {
+        grid-template-columns: repeat(2, 2fr);
+        gap: 50px;
+        margin-top: 50px;
+    }
+}
+
+@media (max-width: 550px) {
+    .projects .grid {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 50px;
+        margin-top: 50px;
+    }
+}

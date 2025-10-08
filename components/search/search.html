@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Vyhledávač</title>
+</head>
+<body>
+    <!-- Hlavní obsah stránky -->
+    <section>
+        <!-- Kontejner pro stylování obsahu -->
+        <div class="wrapper">
+            <!-- Vyhledávací okno -->
+            <h1>Vyhledávání</h1>
+            <div class="search">
+                <h2>Zadejte klíčové slovo</h2>
+                <input type="text" placeholder="Najdi to pravé">
+                <img src="magnifying-glass.png" alt="">
+            </div>
+
+            <!-- Filtrování -->
+            <div class="sort">
+                <h3>Třídit</h3>
+                <input type="radio" name="sort" id="jumpers">
+                <label for="jumpers">Svetry</label>
+                <input type="radio" name="sort" id="shirts">
+                <label for="shirts">Trička</label>
+                <input type="radio" name="sort" id="trousers">
+                <label for="trousers">Kalhoty</label>
+                <input type="radio" name="sort" id="skirts">
+                <label for="skirts">Sukně</label>
+            </div>
+
+            <!-- Volba dalších možností -->
+            <div class="include">
+                <h3>Zahrnout</h3>
+                <input type="checkbox" id="accessories">
+                <label for="accessories">Doplňky</label>
+                <input type="checkbox" id="shoes">
+                <label for="shoes">Obuv</label>
+            </div>
+
+            <!-- Tlačítko pro vyhledávání -->
+            <button>Hledej!</button>
+        </div>
+</body>
+</html>

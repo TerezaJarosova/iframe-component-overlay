@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Carousel</title>
+</head>
+<body>
+    <!-- Kontejner carouselu -->
+    <section class="carousel">
+        <!-- Obal obrázků -->
+        <div class="picture-wrapper">
+             <!-- Radio buttony pro ovládání carouselu -->
+            <input type="radio" name="r" id="r1" checked>
+            <input type="radio" name="r" id="r2">
+            <input type="radio" name="r" id="r3">
+            <input type="radio" name="r" id="r4">
+            <input type="radio" name="r" id="r5">
+
+            <!-- Obrázky v carouselu-->
+            <div class="picture">
+                <img src="img/vacation1.jpg" alt="domek">
+                <img src="img/vacation2.jpg" alt="loď">
+                <img src="img/vacation3.jpg" alt="posezení">
+                <img src="img/vacation4.jpg" alt="pláž">
+                <img src="img/vacation5.jpg" alt="bungalovy">
+            </div>
+        </div>
+
+        <!-- Navigace carouselu -->
+        <nav class="navigation">
+            <label for="r1" class="bar"></label>
+            <label for="r2" class="bar"></label>
+            <label for="r3" class="bar"></label>
+            <label for="r4" class="bar"></label>
+            <label for="r5" class="bar"></label>
+        </nav>
+    </section>
+</body>
+</html>
